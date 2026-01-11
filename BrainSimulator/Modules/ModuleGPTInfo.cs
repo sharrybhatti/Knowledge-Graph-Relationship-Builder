@@ -32,17 +32,7 @@ namespace BrainSimulator.Modules
 
         }
 
-        public override void SetUpAfterLoad()
-        {
-            string apiKey = ConfigurationManager.AppSettings["APIKey"];
-            if (apiKey == null|| !apiKey.StartsWith("sk"))
-            {
-                MessageBox.Show(@"OpenAI GPT API Key was not found in the app.config file. GPT Info requests will be ignored. To set up: after getting an API key from OpenAI, put it in the app.config file in the form:
-    <appSettings>
-        <add key=""APIKey"" value=""your_api_key_here""/>
-", "API Key Not found", MessageBoxButton.OK);
-            }
-        }
+        
 
         public override void Fire()
         {
