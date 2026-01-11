@@ -39,8 +39,7 @@ namespace BrainSimulator.Modules
             {
                 MessageBox.Show(@"OpenAI GPT API Key was not found in the app.config file. GPT Info requests will be ignored. To set up: after getting an API key from OpenAI, put it in the app.config file in the form:
     <appSettings>
-        <add key=""APIKey"" value=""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"" />
-    </appSettings>
+        <add key=""APIKey"" value=""your_api_key_here""/>
 ", "API Key Not found", MessageBoxButton.OK);
             }
         }
